@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=js, initial-scale=1.0">
+    <title>Registration form</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function displayInfo() {
+            // let name= document.getElementById('username').value;
+            let nameee = document.getElementById('username').value;
+            if (nameee == "") {
+                //alert("information is required");
+                let border = document.getElementById('username')
+                border.style.borderColor = 'red';
+                let element = document.getElementById('signal');
+                element.style.display = 'block';
+                return;
+
+            }
+            else {
+                let border = document.getElementById('username')
+                border.style.borderColor = 'green';
+                let element = document.getElementById('signal');
+                element.style.display = 'none';
+            }
+
+
+            let addressss = document.getElementById('Address').value;
+            if (addressss == "") {
+                //alert("information is required");
+                let border = document.getElementById('Address')
+                border.style.borderColor = 'red';
+                let element = document.getElementById('signal1');
+                element.style.display = 'block';
+                return;
+            }
+            else {
+                let border = document.getElementById('Address')
+                border.style.borderColor = 'green';
+                let element = document.getElementById('signal1');
+                element.style.display = 'none';
+            }
+
+
+            let num = document.getElementById('Number').value;
+            if (num == "") {
+                //alert("information is required");
+                let border = document.getElementById('Number')
+                border.style.borderColor = 'red';
+                let element = document.getElementById('signal2');
+                element.style.display = 'block';
+                return;
+            }
+            else {
+                let border = document.getElementById('Number')
+                border.style.borderColor = 'green';
+                let element = document.getElementById('signal2');
+                element.style.display = 'none';
+            }
+
+
+            let mail = document.getElementById('email').value;
+            if (mail == "") {
+                //alert("information is required");
+                let border = document.getElementById('email')
+                border.style.borderColor = 'red';
+                let element = document.getElementById('signal3');
+                element.style.display = 'block';
+                return;
+            }
+            else {
+                let border = document.getElementById('email')
+                border.style.borderColor = 'green';
+                let element = document.getElementById('signal3');
+                element.style.display = 'none';
+            }
+
+
+            let cityy = document.getElementById('City').value;
+            if (cityy == "") {
+                //alert("information is required");
+                let border = document.getElementById('City')
+                border.style.borderColor = 'red';
+                let element = document.getElementById('signal4');
+                element.style.display = 'block';
+                return;
+            }
+            else {
+                let border = document.getElementById('City')
+                border.style.borderColor = 'green';
+                let element = document.getElementById('signal4');
+                element.style.display = 'none';
+            }
+
+            let statee = document.getElementById('state').value;
+            if (statee == "") {
+                //alert("information is required");
+                let border = document.getElementById('state')
+                border.style.borderColor = 'red';
+                let element = document.getElementById('signal5');
+                element.style.display = 'block';
+                return;
+            }
+            else {
+                let border = document.getElementById('state')
+                border.style.borderColor = 'green';
+                let element = document.getElementById('signal5');
+                element.style.display = 'none';
+            }
+
+
+            let pincodee = document.getElementById('pincode').value;
+            if (pincodee == "") {
+                //alert("information is required");
+                let border = document.getElementById('pincode')
+                border.style.borderColor = 'red';
+                let element = document.getElementById('signal6');
+                element.style.display = 'block';
+                return;
+            }
+            else {
+                let border = document.getElementById('pincode')
+                border.style.borderColor = 'green';
+                let element = document.getElementById('signal6');
+                element.style.display = 'none';
+            }
+
+
+            let languagee = document.getElementById('language').value;
+            if (languagee == "") {
+                //alert("information is required");
+                let border = document.getElementById('language')
+                border.style.borderColor = 'red';
+                let element = document.getElementById('signal7');
+                element.style.display = 'block';
+                return;
+            }
+            else {
+                let border = document.getElementById('language')
+                border.style.borderColor = 'green';
+                let element = document.getElementById('signal7');
+                element.style.display = ' none';
+            }
+
+
+            let castee = document.getElementById('caste').value;
+            if (castee == "") {
+                //alert("information is required");
+                let border = document.getElementById('caste')
+                border.style.borderColor = 'red';
+                let element = document.getElementById('signal8');
+                element.style.display = 'block';
+                return;
+            }
+            else {
+                let border = document.getElementById('caste')
+                border.style.borderColor = 'green';
+                let element = document.getElementById('signal8');
+                element.style.display = 'none';
+            }
+
+
+
+            document.getElementById('tname').textContent = nameee;
+            document.getElementById('taddress').textContent = addressss;
+            document.getElementById('tno').textContent = num;
+            document.getElementById('temail').textContent = mail;
+            document.getElementById('tcity').textContent = cityy;
+            document.getElementById('tstate').textContent = statee;
+            document.getElementById('tpincode').textContent = pincodee;
+            document.getElementById('tlanguange').textContent = languagee;
+            document.getElementById('tcaste').textContent = castee;
+
+        }
+
+    </script>
+</head>
+
+<body>
+    <h1 id="heading">Registration Form</h1>
+    <div class="layout">
+        <div class="form">
+
+            <div class="name">
+                <span>Name:</span>
+                <span><input type="text" id="username" placeholder="registered name" onkeydown="displayInfo()"></span>
+                <span id="signal">*information is required*</span>
+            </div>
+            <div class="name">
+                <span>Address::</span>
+                <span><input type="text" id="Address" placeholder="current address" onkeydown="displayInfo()"></span>
+                <span id="signal1">*information is required*</span>
+            </div>
+            <div class="name">
+                <span>Mobile Number:</span>
+                <span><input type="text" id="Number" placeholder="0000000000" onkeydown="displayInfo()"></span>
+                <span id="signal2">*information is required*</span>
+            </div>
+            <div class="name">
+                <span>E-mail:</span>
+                <span><input type="text" id="email" placeholder="xyz@gmail.com" onkeydown="displayInfo()"></span>
+                <span id="signal3">*information is required*</span>
+            </div>
+            <div class="name">
+                <span>City:</span>
+                <span><input type="text" id="City" placeholder="eg.Bhopal" onkeydown="displayInfo()"></span>
+                <span id="signal4">*information is required*</span>
+            </div>
+            <div class="name">
+                <span>State:</span>
+                <span><input type="text" id="state" placeholder="eg.MadhyaPradesh" onkeydown="displayInfo()"></span>
+                <span id="signal5">*information is required*</span>
+            </div>
+            <div class="name">
+                <span>Pin Code:</span>
+                <span><input type="text" id="pincode" placeholder="000000" onkeydown="displayInfo()"></span>
+                <span id="signal6">*information is required*</span>
+            </div>
+            <div class="name">
+                <span>Language:</span>
+                <span><input type="text" id="language" placeholder="eg.Hindi" onkeydown="displayInfo()"></span>
+                <span id="signal7">*information is required*</span>
+            </div>
+            <div class="name">
+                <span>Caste:</span>
+                <span><input type="text" id="caste" placeholder="eg.General" onkeydown="displayInfo()"></span>
+                <span id="signal8">*information is required*</span>
+            </div>
+        </div>
+        <div class="form2">
+            <table>
+                <tr>
+                    <th>NAME</th>
+                    <th>ADDRESS</th>
+                    <th>NUMBER</th>
+                    <th>EMAIL</th>
+                    <th>CITY</th>
+                    <th>STATE</th>
+                    <th>PINCODE</th>
+                    <th>LANGUAGE</th>
+                    <th>CASTE</th>
+                </tr>
+                <tr>
+                    <td id="tname">name</td>
+                    <td id="taddress">address</td>
+                    <td id="tno">number</td>
+                    <td id="temail">email</td>
+                    <td id="tcity">city</td>
+                    <td id="tstate">state</td>
+                    <td id="tpincode">pincode</td>
+                    <td id="tlanguage">language</td>
+                    <td id="tcaste">caste</td>
+                </tr>
+            </table>
+        </div>
+        <div class="form-button">
+            <button onclick="displayInfo()">Register Now</button>
+        </div>
+    </div>
+</body>
+
+</html>

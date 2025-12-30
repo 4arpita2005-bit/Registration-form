@@ -1,0 +1,90 @@
+body {
+    border: 10px solid black;
+    
+}
+.layout{
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 1024px;
+    
+}
+.form {
+max-width: 600px;
+max-height: 600px;
+}
+#heading {
+    text-align: center;
+}
+.name {
+        margin: 30px;
+    font-weight: bold;
+    display: flex;
+}
+table, th, td{
+    border: 2px solid black;
+    box-sizing: border-box;
+    border-collapse: collapse;
+}
+th {
+    padding: 10px;
+}
+td{
+    padding: 10px;
+}
+.form-button {
+    margin: 20px;
+}
+#signal{
+    background-color: red;
+    color: black;
+    display: none;
+    max-width: 200px;
+}
+#signal1{
+    background-color: red;
+    color: black;
+    display: none;
+    max-width: 200px;
+}
+#signal2{
+    background-color: red;
+    color: black;
+    display: none;
+    max-width: 200px;
+}
+#signal3{
+    background-color: red;
+    color: black;
+    display: none;
+    max-width: 200px;
+}
+#signal4{
+    background-color: red;
+    color: black;
+    display: none;
+    max-width: 200px;
+}
+#signal5{
+    background-color: red;
+    color: black;
+    display: none;
+    max-width: 200px;
+}
+#signal6{
+    background-color: red;
+    color: black;
+    display: none;
+    max-width: 200px;
+}
+#signal7{
+    background-color: red;
+    color: black;
+    display: none;
+    max-width: 200px;
+}
+#signal8{
+    background-color: red;
+    color: black;
+    display: none;
+    max-width: 200px;
+}
